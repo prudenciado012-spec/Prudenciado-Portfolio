@@ -1,0 +1,104 @@
+/* Shared styles (converted from Figma) */
+:root{
+  --bg:#050505; --text:#f5f7fc; --muted:#a7b5ce; --accent:#aac1ff;
+  --card:#101d34; --card-line:#354a6c; --line:#27354d; --blue:#2563eb;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  min-height:100vh; color:var(--text); font-family:"Inter",system-ui,sans-serif;
+  background:
+    linear-gradient(90deg,rgba(18,59,131,.55),transparent 16%,transparent 84%,rgba(18,59,131,.85)),
+    var(--bg);
+  background-attachment:fixed;
+}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
+
+/* Page frame */
+.page{max-width:1440px;min-height:100vh;margin:0 auto;padding:42px clamp(20px,5.5vw,80px) 26px;display:flex;flex-direction:column}
+.nav{display:flex;align-items:center;gap:32px;height:46px;padding-bottom:0}
+.nav .logo{flex:1;font-weight:600;font-size:18px}
+.nav a{font-size:14px;color:var(--muted)}
+.nav a[aria-current="page"]{color:var(--text);font-weight:500}
+.nav .pill{padding:12px 28px;border:1px solid #3e5274;border-radius:24px;background:#142137;color:var(--text);font-weight:500;white-space:nowrap}
+.nav .pill.filled{background:var(--accent);color:#0b1731}
+.rule{height:1px;background:var(--line);border:0;margin-top:29px}
+main{flex:1;padding:64px 0;display:flex;flex-direction:column;gap:44px}
+.footer{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:16px;font-size:11px;color:var(--muted)}
+.footer span:last-child{font-size:10px;font-weight:500}
+
+/* Type */
+.label{font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--accent);text-transform:uppercase}
+.display{font-size:clamp(40px,5.3vw,76px);font-weight:500;letter-spacing:-.05em;line-height:1.08;margin-top:22px}
+.lead{font-size:clamp(16px,1.4vw,20px);line-height:1.55;color:var(--muted);margin-top:22px}
+.intro .display.sm{font-size:clamp(38px,4.7vw,68px);letter-spacing:-.044em}
+
+/* Cards */
+.card{background:var(--card);border:1px solid var(--card-line);border-radius:20px;padding:36px 40px}
+.card hr{border:0;height:1px;background:var(--card-line);margin:30px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cards .card{padding:30px;min-height:290px;display:flex;flex-direction:column;gap:22px}
+.cards .tag{font-size:10px;font-weight:500;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.cards h2{font-size:32px;font-weight:500;line-height:1.2}
+.cards p{flex:1;font-size:16px;line-height:1.55;color:var(--muted)}
+.cards .meta{flex:none;font-size:12px;font-weight:500;color:var(--accent)}
+.note{display:flex;gap:24px;line-height:1.55}
+.note b{width:180px;flex:none;font-size:11px;font-weight:600;color:var(--accent);text-transform:uppercase}
+.note span{color:var(--muted);font-size:16px}
+
+/* About page */
+.about-top{display:grid;grid-template-columns:minmax(0,714px) minmax(0,426px);justify-content:space-between;gap:48px;align-items:start}
+.about-top .display{font-size:clamp(44px,5.3vw,76px)}
+.about-top p{color:var(--muted)}
+.about-top .intro-1{font-size:20px;line-height:1.65;margin-top:25px}
+.about-top .intro-2{font-size:16px;line-height:1.65;margin-top:25px;max-width:605px}
+.btn-light{display:inline-block;margin-top:25px;padding:14px 48px;border-radius:25px;background:var(--accent);color:#0b1731;font-weight:600;font-size:15px}
+.id-card{position:relative;min-height:440px;background:var(--card);border:1px solid var(--card-line);border-radius:20px;padding:28px 29px}
+.id-card .row{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);letter-spacing:.16em}
+.id-card .row span:last-child{letter-spacing:0}
+.id-card .mono{display:block;margin:34px 0 0 28px;font-size:clamp(110px,12vw,174px);font-weight:500;letter-spacing:-.08em;line-height:1.45;color:#b2c8ff}
+.id-card hr{border:0;height:1px;background:var(--line);margin:0 0 22px}
+.id-card h2{font-size:26px;font-weight:500}
+.id-card small{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+.values-head{border-top:1px solid var(--line);margin-top:20px;padding-top:32px;font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.values .k{font-size:10px;font-weight:500;letter-spacing:.1em;color:#8faeff;text-transform:uppercase}
+.values h3{font-size:20px;font-weight:500;margin:10px 0}
+.values p{font-size:14px;line-height:1.6;color:var(--muted)}
+
+/* Contact page */
+.email{display:block;font-size:clamp(24px,3.4vw,48px);font-weight:500;letter-spacing:-.03em;line-height:1.25;color:var(--accent);margin-top:28px;overflow-wrap:anywhere}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.notes h3{font-size:22px;font-weight:500;margin:12px 0}
+.notes p{font-size:16px;line-height:1.55;color:var(--muted)}
+
+/* Home page */
+body.home{
+  background:radial-gradient(ellipse 36% 34% at 50% 50%,rgba(37,99,235,.42),rgba(21,52,120,.2) 55%,transparent 100%),var(--bg);
+  background-attachment:fixed;
+  font-family:"Space Grotesk",system-ui,sans-serif;
+}
+.home .page{padding-top:33px}
+.home .nav{height:auto;gap:28px}
+.home .nav .logo{font-size:36px;font-weight:700;letter-spacing:.15em;color:var(--blue)}
+.home .nav a{font-size:14px;font-weight:700;color:#f5f7fa}
+.hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;padding:40px 0}
+.hero .hello{font-family:"Anonymous Pro",monospace;font-weight:700;font-size:24px}
+.hero h1{font-size:clamp(44px,6.7vw,96px);font-weight:700;line-height:1.2}
+.hero h1 span{background:linear-gradient(90deg,#2563eb,#123b83 60%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-family:"Anonymous Pro",monospace;font-size:24px;color:#929baa;max-width:1040px;line-height:1.2}
+.btns{display:flex;gap:106px;margin-top:40px;flex-wrap:wrap;justify-content:center}
+.btn{font-family:"Anonymous Pro",monospace;font-weight:700;font-size:24px;color:#f5f7fa;padding:18px 31px;border-radius:18px;background:#050505;min-width:216px;text-align:center}
+.btn.primary{background:var(--blue)}
+
+/* Small screens */
+@media (max-width:900px){
+  .cards,.values,.notes,.about-top{grid-template-columns:1fr;gap:24px}
+  .nav{gap:16px;flex-wrap:wrap;height:auto}
+  .nav .logo{flex-basis:100%}
+  .note{flex-direction:column;gap:8px}
+  .btns{gap:20px}
+  .hero p,.hero .hello,.btn{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
